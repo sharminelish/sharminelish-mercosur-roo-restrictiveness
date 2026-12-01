@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them as below."
+title: "Rules-of-origin restrictiveness index: MERCOSUR-Singapore FTA"
+authors:
+  - family-names: Sharmin
+    given-names: Elish
+date-released: 2026-12-01
+repository-code: "https://github.com/sharminelish/mercosur-roo-restrictiveness"
+license: MIT
+references:
+  - type: article
+    title: "Trade Preference Utilization Post-Brexit: The Role of Rules of Origin"
+    authors:
+      - family-names: Ayele
+        given-names: Yohannes
+      - family-names: Gasiorek
+        given-names: Michael
+      - family-names: Tong Koecklin
+        given-names: Manuel
+    journal: "World Trade Review"
+    year: 2023
+    doi: "10.1017/S1474745623000228"

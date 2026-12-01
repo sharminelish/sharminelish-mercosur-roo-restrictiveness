@@ -1,0 +1,14 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Source files are downloaded, not redistributed (see data_raw/README.md)
+data_raw/*.pdf
+data_raw/product_codes_*.csv
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
